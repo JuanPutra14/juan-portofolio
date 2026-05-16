@@ -137,7 +137,7 @@ export const techStacks: TechStack[] = [
   },
   {
     category: "Database",
-    items: ["MySQL", "PostgreSQL", "Redis", "Supabase"],
+    items: ["MySQL", "PostgreSQL", "Redis"],
   },
   {
     category: "Tools",
