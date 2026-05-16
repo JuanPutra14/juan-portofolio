@@ -120,6 +120,14 @@ export const projects: Project[] = [
     tech: ["React.js", "TypeScript", "Tailwind CSS"],
     status: "Development",
   },
+  {
+    id: 6,
+    title: "borrowing tools",
+    description:
+      "Feature-rich school equipment borrowing web application with item categories, loan management, return tracking, borrowing history, and real-time data persistence.",
+    tech: ["Golang", "HTML", "Tailwind CSS"],
+    status: "Development",
+  },
 ];
 
 export const techStacks: TechStack[] = [
