@@ -128,12 +128,20 @@ export const projects: Project[] = [
     tech: ["Golang", "HTML", "Tailwind CSS"],
     status: "Development",
   },
+  {
+    id: 7,
+    title: "Clip Generate",
+    description:
+      "Built a video clip generation system that automatically identifies and extracts the best moments from videos, adds synchronized subtitles, and exports shareable clips.",
+    tech: ["Golang", "Python", "API - Gemini"],
+    status: "Development",
+  },
 ];
 
 export const techStacks: TechStack[] = [
   {
     category: "Languages",
-    items: ["JavaScript", "TypeScript", "Golang", "SQL"],
+    items: ["JavaScript", "TypeScript", "Golang", "SQL", "Python"],
   },
   {
     category: "Frontend",
