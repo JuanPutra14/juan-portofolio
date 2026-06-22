@@ -136,6 +136,14 @@ export const projects: Project[] = [
     tech: ["Golang", "Python", "API - Gemini"],
     status: "Development",
   },
+  {
+    id: 8,
+    title: "System POS (Point Of Sales)",
+    description:
+      "Developed a Point of Sales (POS) system for managing transactions, inventory, and sales reporting",
+    tech: ["Golang", "React.Js", "Tailwind CSS", "PostgreSql"],
+    status: "Development",
+  },
 ];
 
 export const techStacks: TechStack[] = [
