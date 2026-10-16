@@ -144,6 +144,22 @@ export const projects: Project[] = [
     tech: ["Golang", "React.Js", "Tailwind CSS", "PostgreSql"],
     status: "Development",
   },
+  {
+    id: 9,
+    title: "Trash Bank",
+    description:
+      "Developed a Trash Bank management system for managing waste deposits, customer accounts, transactions, and balance tracking.",
+    tech: [
+      "Golang",
+      "React.Js",
+      "Tailwind CSS",
+      "PostgreSql",
+      "event driven(outbox pattern)",
+      "Elastic Search",
+      "Redis",
+    ],
+    status: "Production",
+  },
 ];
 
 export const techStacks: TechStack[] = [
