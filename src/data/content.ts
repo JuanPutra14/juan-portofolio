@@ -9,14 +9,14 @@ import {
 export const personalInfo = {
   name: "Juan Putra Omartio",
   title: "Full Stack Developer",
-  age: 17,
+  age: 18,
   birthDate: "June 14, 2008",
   birthPlace: "Jakarta, Indonesia",
   email: "jpomartio08@gmail.com",
   phone: "0896-9266-0562",
   location: "Bekasi, Indonesia",
   summary:
-    "Passionate 17-year-old Full Stack Developer crafting production-ready applications with modern tech stacks. Specialized in React ecosystem, Node.js, and scalable database architecture.",
+    "Passionate 18-year-old Full Stack Developer crafting production-ready applications with modern tech stacks. Specialized in React ecosystem, Node.js, and scalable database architecture.",
   social: {
     linkedin: "https://www.linkedin.com/in/juan-putra-omartio-b1782a403",
     github: "https://github.com/JuanPutra14",
