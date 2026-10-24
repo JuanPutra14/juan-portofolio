@@ -165,6 +165,20 @@ export const projects: Project[] = [
       "Socket.io",
     ],
   },
+  {
+    id: 11,
+    title: "Tumpuk Karbo",
+    description:
+      "Developed a food business website to showcase Tumpuk Karbo, a sandwich brand offering delicious sandwiches made with fresh ingredients.",
+    tech: ["React.Js", "Tailwind CSS"],
+  },
+  {
+    id: 12,
+    title: "Expense Budget Visualizer",
+    description:
+      "Developed a personal expense tracking website to record expenses, monitor spending, and visualize budget usage for better financial management.",
+    tech: ["HTML", "CSS", "JavaScript"],
+  },
 ];
 
 export const techStacks: TechStack[] = [
