@@ -160,6 +160,21 @@ export const projects: Project[] = [
     ],
     status: "Production",
   },
+  {
+    id: 10,
+    title: "Lapor Ruta",
+    description:
+      "Developed a facility damage reporting website that allows users to report damaged facilities and helps administrators manage and track reported issues.",
+    tech: [
+      "Node.Js",
+      "Javascript",
+      "React.Js",
+      "Tailwind CSS",
+      "PostgreSql",
+      "Socket.io",
+    ],
+    status: "Production",
+  },
 ];
 
 export const techStacks: TechStack[] = [
