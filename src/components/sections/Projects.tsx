@@ -3,7 +3,6 @@ import { Layers, ArrowUpRight, GitBranch } from "lucide-react";
 import { projects } from "@/data/content";
 import { SectionTitle } from "@/components/ui/SectionTitle";
 import { Card } from "@/components/ui/Card";
-import { Tag } from "@/components/ui/Tag";
 import { fadeInUp, staggerContainer } from "@/lib/utils";
 
 export const Projects = () => {
@@ -11,6 +10,7 @@ export const Projects = () => {
     <section id="projects" className="section-padding relative overflow-hidden">
       {/* Background pattern */}
       <div className="absolute inset-0 bg-[linear-gradient(rgba(220,38,38,0.02)_1px,transparent_1px),linear-gradient(90deg,rgba(220,38,38,0.02)_1px,transparent_1px)] bg-[size:100px_100px] pointer-events-none" />
+
       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-crimson-600/5 rounded-full blur-3xl pointer-events-none" />
 
       <div className="container-custom relative z-10">
@@ -34,19 +34,9 @@ export const Projects = () => {
 
                 <div className="relative">
                   {/* Header */}
-                  <div className="flex items-start justify-between mb-5">
+                  <div className="flex items-start mb-5">
                     <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-crimson-600/20 to-crimson-800/20 border border-crimson-500/20 flex items-center justify-center group-hover:from-crimson-600/30 group-hover:to-crimson-800/30 group-hover:border-crimson-500/40 transition-all duration-500">
                       <Layers size={24} className="text-crimson-400" />
-                    </div>
-                    <div className="flex items-center gap-2">
-                      <Tag
-                        text={project.status}
-                        variant={
-                          project.status === "Production"
-                            ? "success"
-                            : "outline"
-                        }
-                      />
                     </div>
                   </div>
 
@@ -54,6 +44,7 @@ export const Projects = () => {
                   <h3 className="text-xl font-bold text-white mb-3 group-hover:text-crimson-300 transition-colors duration-300">
                     {project.title}
                   </h3>
+
                   <p className="text-gray-400 text-sm leading-relaxed mb-6 line-clamp-3">
                     {project.description}
                   </p>
@@ -78,12 +69,14 @@ export const Projects = () => {
                         {project.tech.length} tech
                       </span>
                     </div>
+
                     <div className="flex items-center gap-3">
                       {project.github && (
                         <a
                           href={project.github}
                           target="_blank"
                           rel="noopener noreferrer"
+                          aria-label={`GitHub ${project.title}`}
                           className="text-gray-500 hover:text-white transition-colors"
                         >
                           <svg
@@ -96,6 +89,7 @@ export const Projects = () => {
                           </svg>
                         </a>
                       )}
+
                       {project.link && (
                         <a
                           href={project.link}

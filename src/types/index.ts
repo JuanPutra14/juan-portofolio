@@ -3,7 +3,6 @@ export interface Project {
   title: string;
   description: string;
   tech: string[];
-  status: 'Production' | 'Development';
   link?: string;
   github?: string;
 }

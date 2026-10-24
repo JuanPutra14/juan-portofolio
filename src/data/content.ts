@@ -84,9 +84,8 @@ export const projects: Project[] = [
     id: 1,
     title: "SIPRESI",
     description:
-      "Student Achievement & Violation Management System. Comprehensive web app for tracking student achievements and disciplinary records, production-ready.",
+      "Student Achievement & Violation Management System. Comprehensive web app for tracking student achievements and disciplinary records.",
     tech: ["React.js", "Golang", "MySQL", "Tailwind CSS"],
-    status: "Production",
   },
   {
     id: 2,
@@ -94,23 +93,20 @@ export const projects: Project[] = [
     description:
       "Enterprise Resource Planning for PT ANTARESTAR OUTDOOR. Managed inventory, sales tracking, and reporting modules with real-time analytics.",
     tech: ["React.js", "Node.js", "MySQL", "Express.js", "Typescript"],
-    status: "Production",
   },
   {
     id: 3,
     title: "Es Teler Don Juan",
     description:
       "Company profile website for a local beverage business with product showcase, ordering system, and responsive mobile-first design.",
-    tech: ["React.js", "Tailwind CSS", "TypeScript", "Tailwind CSS"],
-    status: "Production",
+    tech: ["React.js", "Tailwind CSS", "TypeScript"],
   },
   {
     id: 4,
     title: "Field Book",
     description:
-      "Sports field booking platform with scheduling, payment integration, and real-time availability tracking. Currently in development.",
+      "Sports field booking platform with scheduling, payment integration, and real-time availability tracking.",
     tech: ["Golang", "MySQL", "Next.js", "Tailwind CSS"],
-    status: "Development",
   },
   {
     id: 5,
@@ -118,7 +114,6 @@ export const projects: Project[] = [
     description:
       "Feature-rich task management app with categories, priorities, deadlines, and progress tracking with data persistence.",
     tech: ["React.js", "TypeScript", "Tailwind CSS"],
-    status: "Development",
   },
   {
     id: 6,
@@ -126,7 +121,6 @@ export const projects: Project[] = [
     description:
       "Feature-rich school equipment borrowing web application with item categories, loan management, return tracking, borrowing history, and real-time data persistence.",
     tech: ["Golang", "HTML", "Tailwind CSS"],
-    status: "Development",
   },
   {
     id: 7,
@@ -134,15 +128,13 @@ export const projects: Project[] = [
     description:
       "Built a video clip generation system that automatically identifies and extracts the best moments from videos, adds synchronized subtitles, and exports shareable clips.",
     tech: ["Golang", "Python", "API - Gemini"],
-    status: "Development",
   },
   {
     id: 8,
     title: "System POS (Point Of Sales)",
     description:
-      "Developed a Point of Sales (POS) system for managing transactions, inventory, and sales reporting",
+      "Developed a Point of Sales (POS) system for managing transactions, inventory, and sales reporting.",
     tech: ["Golang", "React.Js", "Tailwind CSS", "PostgreSql"],
-    status: "Development",
   },
   {
     id: 9,
@@ -158,7 +150,6 @@ export const projects: Project[] = [
       "Elastic Search",
       "Redis",
     ],
-    status: "Production",
   },
   {
     id: 10,
@@ -173,7 +164,6 @@ export const projects: Project[] = [
       "PostgreSql",
       "Socket.io",
     ],
-    status: "Production",
   },
 ];
 
