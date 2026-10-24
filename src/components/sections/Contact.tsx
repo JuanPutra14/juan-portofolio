@@ -29,7 +29,12 @@ export const Contact = () => {
       icon: WhatsAppIcon,
       label: "WhatsApp",
       value: personalInfo.phone,
-      href: `https://wa.me/${personalInfo.phone.replace(/[^0-9]/g, "")}?text=Hi%20Juan%2C%20I%20saw%20your%20portfolio%20and%20I'm%20interested%20in%20working%20with%20you!`,
+      href: `https://wa.me/62${personalInfo.phone
+        .replace(/[^0-9]/g, "")
+        .replace(
+          /^0/,
+          "",
+        )}?text=Hi%20Juan%2C%20I%20saw%20your%20portfolio%20and%20I'm%20interested%20in%20working%20with%20you!`,
       color:
         "from-emerald-600/20 to-emerald-800/20 text-emerald-400 border-emerald-500/20 hover:bg-emerald-950/30 hover:border-emerald-500/40",
       description: "Fastest response",
