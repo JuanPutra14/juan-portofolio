@@ -37,6 +37,7 @@ export const Footer = () => {
                   "Home",
                   "About",
                   "Experience",
+                  "Certificates",
                   "Projects",
                   "Skills",
                   "Contact",

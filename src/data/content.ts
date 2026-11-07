@@ -4,6 +4,7 @@ import {
   Education,
   Achievement,
   TechStack,
+  Certificate,
 } from "@/types";
 
 export const personalInfo = {
@@ -46,18 +47,24 @@ export const experiences: Experience[] = [
 export const education: Education[] = [
   {
     id: 1,
+    school: "UNIVERSITAS BINA SARANA INFORMATIKA",
+    level: "S1 INFORMATIKA — FAKULTAS TEKNIK DAN INFORMATIKA",
+    period: "2026 - PRESENT",
+  },
+  {
+    id: 2,
     school: "SMKN 5 Kota Bekasi",
     level: "Vocational High School - Software Engineering (RPL)",
     period: "2023 - 2026",
   },
   {
-    id: 2,
+    id: 3,
     school: "SMPN 38 Kota Bekasi",
     level: "Junior High School",
     period: "2020 - 2023",
   },
   {
-    id: 3,
+    id: 4,
     school: "SDN Perwira 6",
     level: "Elementary School",
     period: "2014 - 2020",
@@ -178,6 +185,53 @@ export const projects: Project[] = [
     description:
       "Developed a personal expense tracking website to record expenses, monitor spending, and visualize budget usage for better financial management.",
     tech: ["HTML", "CSS", "JavaScript"],
+  },
+];
+export const certificates: Certificate[] = [
+  {
+    id: 1,
+    title: "Internship Certificate",
+    issuer: "PT ANTARESTAR OUTDOOR",
+    date: "2025",
+    description:
+      "Certificate of internship completion as an FullStack Developer at PT ANTARESTAR OUTDOOR, with a Very Good score of 90/100.",
+    image: "/images/certificates/serti-pkl.webp",
+  },
+  {
+    id: 2,
+    title: "Software Engineering Competency",
+    issuer: "SMKN 5 Kota Bekasi",
+    date: "2025",
+    description:
+      "Software Engineering competency certification with a Very Competent score of 98/100, demonstrating the successful development of an equipment borrowing application.",
+    image: "/images/certificates/serti-ujikom.webp",
+  },
+  {
+    id: 3,
+    title: "Coding Camp Software Engineer",
+    issuer: "Coding Camp",
+    date: "2026",
+    description:
+      "Certificate of participation in the Coding Camp Software Engineer program, demonstrating participation in software engineering learning and development activities.",
+    image: "/images/certificates/serti-coding-camp.webp",
+  },
+  {
+    id: 4,
+    title: "Participant Web Development",
+    issuer: "HIMATIK, Politeknik Negeri Jakarta",
+    date: "2026",
+    description:
+      "Certificate of participation in a Web Development event organized by HIMATIK, Politeknik Negeri Jakarta, as a participant.",
+    image: "/images/certificates/serti-itechno.webp",
+  },
+  {
+    id: 5,
+    title: "Participant Entrepreneurship Seminar",
+    issuer: "Entrepreneurship Seminar",
+    date: "2026",
+    description:
+      "Certificate of participation in an Entrepreneurship Seminar, gaining insights into entrepreneurship, business development, and entrepreneurial mindset.",
+    image: "/images/certificates/serti-entre-seminar.webp",
   },
 ];
 
